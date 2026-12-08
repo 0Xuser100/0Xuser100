@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Who am I: Mahmoud Abdelhamid, AI Engineer in Egypt. Builds production RAG, multi-agent backends, LLM evaluation, fine-tuning and serving. Now shipping SaudiLendGateAI, MCP-Borsa, Baseera, and civil-code-llm in progress.">
+<style>
+  @keyframes type { from { opacity: 0; transform: translateX(-6px) } to { opacity: 1; transform: none } }
+  .ln { opacity: 0; animation: type .38s ease-out forwards }
+  @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+  .cur { animation: blink 1.1s steps(1) infinite }
+  @keyframes breathe { 0%, 100% { opacity: .35; transform: scale(1) } 50% { opacity: 0; transform: scale(2.6) } }
+  .halo { transform-box: fill-box; transform-origin: center; animation: breathe 2.4s ease-in-out infinite }
+  @media (prefers-reduced-motion: reduce) { .ln { animation: none; opacity: 1 } .cur, .halo { animation: none } }
+</style>
+<rect width="1200" height="410" fill="#FFFFFF"/>
+<rect x="1" y="1" width="742" height="408" rx="12" fill="#F6F8FA" stroke="#D3DDE6"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 h718 a12 12 0 0 1 12 12 v29 h-742 z" fill="#EAEEF2"/>
+<line x1="1" y1="42" x2="743" y2="42" stroke="#D3DDE6"/>
+<circle cx="24" cy="21.5" r="6" fill="#FF5F57"/>
+<circle cx="44" cy="21.5" r="6" fill="#FEBC2E"/>
+<circle cx="64" cy="21.5" r="6" fill="#28C840"/>
+<text x="372.0" y="26" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" fill="#57606A">mahmoud@0xuser100: ~</text>
+<text class="ln" style="animation-delay:0.25s" x="28" y="78" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve"><tspan fill="#C2410C">$ </tspan><tspan fill="#0B0F14">whoami --json</tspan></text>
+<text class="ln" style="animation-delay:0.36s" x="28" y="103" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve"><tspan fill="#8C959F">{</tspan></text>
+<text class="ln" style="animation-delay:0.47s" x="28" y="128" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"name"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">        </tspan><tspan fill="#1A7F37">"Mahmoud Abdelhamid"</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:0.58s" x="28" y="153" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"role"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">        </tspan><tspan fill="#1A7F37">"AI Engineer @ ThinkTech"</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:0.69s" x="28" y="178" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"location"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">    </tspan><tspan fill="#1A7F37">"Egypt · remote-friendly"</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:0.8s" x="28" y="203" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"builds"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">      </tspan><tspan fill="#8C959F">[</tspan><tspan fill="#1A7F37">"production RAG"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"multi-agent backends"</tspan><tspan fill="#8C959F">]</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:0.91s" x="28" y="228" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"also_builds"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F"> </tspan><tspan fill="#8C959F">[</tspan><tspan fill="#1A7F37">"LLM evaluation"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"fine-tuning &amp; serving"</tspan><tspan fill="#8C959F">]</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:1.02s" x="28" y="253" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"stack"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">       </tspan><tspan fill="#8C959F">[</tspan><tspan fill="#1A7F37">"Python"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"FastAPI"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"Dapr"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"Temporal"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"AKS"</tspan><tspan fill="#8C959F">]</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:1.13s" x="28" y="278" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"open_to"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">     </tspan><tspan fill="#8C959F">[</tspan><tspan fill="#1A7F37">"freelance AI work"</tspan><tspan fill="#8C959F">, </tspan><tspan fill="#1A7F37">"research collabs"</tspan><tspan fill="#8C959F">]</tspan><tspan fill="#8C959F">,</tspan></text>
+<text class="ln" style="animation-delay:1.24s" x="28" y="303" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve">  <tspan fill="#0969DA">"superpower"</tspan><tspan fill="#8C959F">: </tspan><tspan fill="#8C959F">  </tspan><tspan fill="#1A7F37">"LLM demos → systems that survive prod"</tspan></text>
+<text class="ln" style="animation-delay:1.35s" x="28" y="328" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15" xml:space="preserve"><tspan fill="#8C959F">}</tspan></text>
+<text class="ln" style="animation-delay:1.46s" x="28" y="359" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="15"><tspan fill="#C2410C">$ </tspan><tspan class="cur" fill="#0969DA">▍</tspan></text>
+<rect x="773" y="1" width="426" height="408" rx="12" fill="#F6F8FA" stroke="#D3DDE6"/>
+<text x="800" y="44" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#57606A">NOW SHIPPING</text>
+<line x1="800" y1="60" x2="1172" y2="60" stroke="#D3DDE6"/>
+<g class="ln" style="animation-delay:0.6s">
+  <circle class="halo" style="animation-delay:0.0s" cx="808" cy="97" r="6" fill="#1A7F37"/>
+  <circle cx="808" cy="97" r="5" fill="#1A7F37"/>
+  <text x="828" y="102" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0B0F14">SaudiLendGateAI</text>
+  <text x="828" y="126" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#57606A">financial statements → credit insights</text>
+</g>
+<g class="ln" style="animation-delay:0.85s">
+  <circle class="halo" style="animation-delay:0.6s" cx="808" cy="163" r="6" fill="#1A7F37"/>
+  <circle cx="808" cy="163" r="5" fill="#1A7F37"/>
+  <text x="828" y="168" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0B0F14">MCP-Borsa</text>
+  <text x="828" y="192" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#57606A">multi-agent brokerage chat over SSE</text>
+</g>
+<g class="ln" style="animation-delay:1.1s">
+  <circle class="halo" style="animation-delay:1.2s" cx="808" cy="229" r="6" fill="#1A7F37"/>
+  <circle cx="808" cy="229" r="5" fill="#1A7F37"/>
+  <text x="828" y="234" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0B0F14">Baseera</text>
+  <text x="828" y="258" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#57606A">company research on the Cloudflare edge</text>
+</g>
+<g class="ln" style="animation-delay:1.35s">
+  <circle class="halo" style="animation-delay:1.7999999999999998s" cx="808" cy="295" r="6" fill="#9A6700"/>
+  <circle cx="808" cy="295" r="5" fill="#9A6700"/>
+  <text x="828" y="300" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0B0F14">civil-code-llm</text>
+  <text x="828" y="324" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#57606A">QLoRA → vLLM → agent · in progress</text>
+</g>
+<g class="ln" style="animation-delay:1.6s">
+  <rect x="800" y="347" width="120" height="26" rx="13" fill="none" stroke="#0969DA" stroke-opacity=".55"/>
+  <text x="860.0" y="364" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#0969DA">Kaggle Expert</text>
+  <rect x="930" y="347" width="98" height="26" rx="13" fill="none" stroke="#0969DA" stroke-opacity=".55"/>
+  <text x="979.0" y="364" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#0969DA">ECPC coach</text>
+  <rect x="1038" y="347" width="113" height="26" rx="13" fill="none" stroke="#0969DA" stroke-opacity=".55"/>
+  <text x="1094.5" y="364" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#0969DA">1000+ solved</text>
+</g>
+</svg>

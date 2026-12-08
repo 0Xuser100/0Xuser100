@@ -22,6 +22,7 @@ GATE_X = 992  # human-in-the-loop approval, between agents and stream
 
 LINE_Y = 96
 X0, X1 = 60, 1140
+DUR = 4.4  # seconds for one pulse to cross the spine
 
 THEMES = {
     "dark": {
@@ -46,7 +47,7 @@ THEMES = {
     },
 }
 
-TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="Mahmoud Abdulhamid, AI engineer. A pipeline: documents, OCR with Document AI, embeddings, retrieval with Qdrant, a supervisor agent, human approval, then a stream over SSE.">
+TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="Mahmoud Abdelhamid, AI engineer. A pipeline: documents, OCR with Document AI, embeddings, retrieval with Qdrant, a supervisor agent, human approval, then a stream over SSE.">
 <defs>
   <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="__SIGNAL__" stop-opacity="0"/>
@@ -64,8 +65,21 @@ TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" wid
     88%  { opacity: 1 }
     100% { transform: translateX(__SPAN__px); opacity: 0 }
   }
-  .pulse { animation: flow 4.4s cubic-bezier(.45,.05,.55,.95) infinite }
-  @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0 } }
+  /* linear, so each stage can light up exactly when the pulse reaches it */
+  .pulse { animation: flow __DUR__s linear infinite }
+  @keyframes ping {
+    0%   { opacity: .95; transform: scale(1) }
+    16%  { opacity: 0;   transform: scale(3.4) }
+    100% { opacity: 0;   transform: scale(3.4) }
+  }
+  .ping { opacity: 0; transform-box: fill-box; transform-origin: center;
+          animation: ping __DUR__s ease-out infinite }
+  @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+  .blink { animation: blink 1.1s steps(1) infinite }
+  @media (prefers-reduced-motion: reduce) {
+    .pulse, .ping { animation: none; opacity: 0 }
+    .blink { animation: none }
+  }
 </style>
 
 <rect width="1200" height="286" fill="__GROUND__"/>
@@ -82,8 +96,8 @@ __GATE__
   <circle cx="0" cy="__LINE_Y__" r="4.5" fill="__SIGNAL__"/>
 </g>
 
-<text x="60" y="222" font-family="__SANS__" font-size="43" font-weight="700" letter-spacing="-1.3" fill="__NAME__">MAHMOUD ABDULHAMID</text>
-<text x="62" y="252" font-family="__MONO__" font-size="16.5" fill="__ROLE__">AI engineer, production RAG and multi-agent systems</text>
+<text x="60" y="222" font-family="__SANS__" font-size="43" font-weight="700" letter-spacing="-1.3" fill="__NAME__">MAHMOUD ABDELHAMID</text>
+<text x="62" y="252" font-family="__MONO__" font-size="16.5" fill="__ROLE__">AI engineer, production RAG and multi-agent systems<tspan class="blink" fill="__SIGNAL__"> ▍</tspan></text>
 <text x="1140" y="222" text-anchor="end" font-family="__MONO__" font-size="14" fill="__MUTED__">retries, dead letters, checkpoints</text>
 <text x="1140" y="248" text-anchor="end" font-family="__MONO__" font-size="14" fill="__MUTED__">so one bad document never stops the queue</text>
 </svg>
@@ -92,15 +106,22 @@ __GATE__
 STAGE_TPL = """<g>
   <line x1="__X__" y1="__TICK_TOP__" x2="__X__" y2="__TICK_BOT__" stroke="__RULE__" stroke-width="1.5"/>
   <circle cx="__X__" cy="__LINE_Y__" r="5" fill="__GROUND__" stroke="__SIGNAL__" stroke-width="2"/>
+  <circle class="ping" style="animation-delay:__DELAY__s" cx="__X__" cy="__LINE_Y__" r="5" fill="none" stroke="__SIGNAL__" stroke-width="2"/>
   <text x="__X__" y="62" text-anchor="middle" font-family="__MONO__" font-size="20" fill="__NAME__">__LABEL__</text>
   <text x="__X__" y="130" text-anchor="middle" font-family="__MONO__" font-size="14" fill="__MUTED__">__SUB__</text>
 </g>"""
 
 GATE_TPL = """<g>
   <path d="M __X__ __D_TOP__ L __D_R__ __LINE_Y__ L __X__ __D_BOT__ L __D_L__ __LINE_Y__ Z" fill="__GROUND__" stroke="__WARN__" stroke-width="2"/>
+  <path class="ping" style="animation-delay:__DELAY__s" d="M __X__ __D_TOP__ L __D_R__ __LINE_Y__ L __X__ __D_BOT__ L __D_L__ __LINE_Y__ Z" fill="none" stroke="__WARN__" stroke-width="2"/>
   <line x1="__X__" y1="__D_BOT__" x2="__X__" y2="146" stroke="__WARN__" stroke-width="1" stroke-opacity="0.5"/>
   <text x="__X__" y="162" text-anchor="middle" font-family="__MONO__" font-size="14" fill="__WARN__">you approve</text>
 </g>"""
+
+
+def delay(x):
+    """When the linear pulse reaches x, as an animation delay."""
+    return round((x - X0) / (X1 - X0) * DUR, 3)
 
 
 def fill(template, mapping):
@@ -128,17 +149,17 @@ def build(theme):
     )
 
     stages = "\n".join(
-        fill(STAGE_TPL, dict(base, X=x, LABEL=label, SUB=sub, TICK_TOP=LINE_Y - 13, TICK_BOT=LINE_Y + 13))
+        fill(STAGE_TPL, dict(base, X=x, DELAY=delay(x), LABEL=label, SUB=sub, TICK_TOP=LINE_Y - 13, TICK_BOT=LINE_Y + 13))
         for x, label, sub in STAGES
     )
     gate = fill(
         GATE_TPL,
-        dict(base, X=GATE_X, D_TOP=LINE_Y - 11, D_BOT=LINE_Y + 11, D_L=GATE_X - 11, D_R=GATE_X + 11),
+        dict(base, X=GATE_X, DELAY=delay(GATE_X), D_TOP=LINE_Y - 11, D_BOT=LINE_Y + 11, D_L=GATE_X - 11, D_R=GATE_X + 11),
     )
 
     return fill(
         TEMPLATE,
-        dict(base, STAGES=stages, GATE=gate, SPAN=X1 - X0, PULSE_TOP=LINE_Y - 1.5),
+        dict(base, STAGES=stages, GATE=gate, SPAN=X1 - X0, DUR=DUR, PULSE_TOP=LINE_Y - 1.5),
     )
 
 

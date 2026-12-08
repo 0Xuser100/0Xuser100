@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-light.svg" />
-  <img alt="Mahmoud Abdulhamid — AI engineer, production RAG and multi-agent systems" src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-dark.svg" width="100%" />
+  <img alt="Mahmoud Abdelhamid — AI engineer, production RAG and multi-agent systems" src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/hero-dark.svg" width="100%" />
 </picture>
 
 <table align="center" width="100%">
@@ -29,30 +29,11 @@
 
 ## 👨‍💻 Who Am I?
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="290" />
-
-```yaml
-name:     Mahmoud Abdulhamid
-role:     AI Engineer @ ThinkTech
-location: Egypt 🇪🇬  (remote-friendly)
-focus:
-  - Production RAG over messy real documents
-  - Multi-agent backends (Dapr, MCP, Temporal)
-  - LLM evaluation, tracing & observability
-  - Fine-tuning & serving small LLMs (QLoRA, vLLM)
-shipping_now:
-  - Saudi lending & credit analysis engine
-  - Multi-agent brokerage chat backend
-  - Edge-native company research platform
-also:
-  - Kaggle Expert · ECPC coach · 1000+ solved
-open_to:
-  - Freelance & contract AI work
-  - Research collaborations
-superpower: "Turning LLM demos into systems that survive prod"
-```
-
-<br clear="right"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-light.svg" />
+  <img alt="whoami --json: Mahmoud Abdelhamid, AI Engineer at ThinkTech in Egypt. Builds production RAG, multi-agent backends, LLM evaluation, fine-tuning and serving. Now shipping SaudiLendGateAI, MCP-Borsa, Baseera, and civil-code-llm (in progress)." src="https://raw.githubusercontent.com/0Xuser100/0Xuser100/main/assets/whoami-dark.svg" width="100%" />
+</picture>
 
 ---
 
