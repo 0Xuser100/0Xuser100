@@ -39,6 +39,7 @@ focus:
   - Production RAG over messy real documents
   - Multi-agent backends (Dapr, MCP, Temporal)
   - LLM evaluation, tracing & observability
+  - Fine-tuning & serving small LLMs (QLoRA, vLLM)
 shipping_now:
   - Saudi lending & credit analysis engine
   - Multi-agent brokerage chat backend
@@ -98,12 +99,36 @@ Plus AI courses on Udemy & Udacity.
 <tr>
 <td width="50%" valign="top">
 
-#### [🧠 OrionIntel](https://github.com/0Xuser100/OrionIntel)
-Modular RAG platform for company files, finance reports and books — layered architecture, async MongoDB persistence, pluggable LLM & vector-DB provider factories.
+#### [🧪 civil-code-llm](https://github.com/0Xuser100/civil-code-llm) `in progress`
+Fine-tune → serve → agent: QLoRA on Qwen2.5-3B to fix the RAG baseline's citation and abstention errors, served with its base model on one vLLM server, wrapped in a planner + specialist tool-calling agent. Leak-free eval and serving benchmarks.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TRL](https://img.shields.io/badge/TRL_+_QLoRA-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen2.5--3B-6F42C1?style=flat-square)
+![Agents](https://img.shields.io/badge/Tool_calling-1C3C3C?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+#### [⚖️ Egyptian Civil Code RAG](https://github.com/0Xuser100/egyptian-civil-code-rag)
+Bilingual legal QA over 1,093 articles extracted from the source PDF. BGE-M3 + FAISS retrieval (Recall@5 100%, MRR 0.975), DVC pipeline, Langfuse + MLflow tracing, RAGAS evaluation, Dockerised FastAPI.
+
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
+![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-4B8BBE?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [🧠 OrionIntel](https://github.com/0Xuser100/OrionIntel)
+RAG platform for company files, finance reports and books — Celery + RabbitMQ ingestion workers with an idempotency ledger, pluggable OpenAI/Cohere and pgvector/Qdrant providers, Prometheus + Grafana monitoring.
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/Motor-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
 
 </td>
@@ -229,10 +254,19 @@ Prescription OCR → clinical & policy rules → approve / reject / flag, biling
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-F97316?style=for-the-badge&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logoColor=white)
 
+### Fine-tuning & Serving
+![TRL](https://img.shields.io/badge/HF_TRL-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT_/_QLoRA-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![BentoML](https://img.shields.io/badge/BentoML-000000?style=for-the-badge&logoColor=white)
+
 ### Evaluation & Observability
 ![Langfuse](https://img.shields.io/badge/Langfuse-4B8BBE?style=for-the-badge&logoColor=white)
 ![Ragas](https://img.shields.io/badge/Ragas-00897B?style=for-the-badge&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ### Document AI & OCR
